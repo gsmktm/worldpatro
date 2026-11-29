@@ -1,0 +1,2 @@
+# Consolidated V0.9.1
+Single working tree based on cumulative V0.9, not nine conflicting copies. Includes all nine development milestones. No new calendar data is claimed. Four table-backed calendars remain unavailable. Prior reports are historical; current reports are separate. Setup generates local secrets only if .env is absent. Existing databases need reviewed migrations. Native mobile projects still require bootstrap. No production release.

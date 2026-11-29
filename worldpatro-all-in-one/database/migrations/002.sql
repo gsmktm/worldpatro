@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS one_approved_source_per_calendar ON sources(calendar_id) WHERE status='approved';

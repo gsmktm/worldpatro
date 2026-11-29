@@ -1,0 +1,1 @@
+No reference calendar datasets are bundled. See ../../docs/SOURCES.md and root README for approved import format.

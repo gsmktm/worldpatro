@@ -1,0 +1,3 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:worldpatro/core.dart';
+void main(){test('cross-origin rejected',(){expect(()=>endpoint('https://example.com','//evil.example/x'),throwsFormatException);});test('nine distinct calendars',(){expect(ids.toSet().length,9);expect(nepali.length,9);});test('release refuses HTTP',(){expect(()=>endpoint('http://example.com','/health'),throwsFormatException);});test('debug emulator only',(){expect(endpoint('http://10.0.2.2:8000','/health',debug:true).host,'10.0.2.2');expect(()=>endpoint('http://example.com','/health',debug:true),throwsFormatException);});}
