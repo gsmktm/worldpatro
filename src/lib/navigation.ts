@@ -16,6 +16,8 @@ export const NAV_ITEMS:NavItem[]=[
 {slug:"astrology",label:"Astrology studio",ne:"ज्योतिष अध्ययन",icon:"sparkles",description:"Planetary positions and traditional interpretation",group:"JYOTISH"},
 {slug:"world",label:"World intelligence",ne:"विश्व जानकारी",icon:"globe",description:"Country indicators and public data",group:"EXPLORE"},
 {slug:"people",label:"Public lives atlas",ne:"व्यक्तित्व सङ्ग्रह",icon:"users",description:"Public profiles with evidence",group:"EXPLORE"},
+{slug:"legacy",label:"Nepal Legacy Atlas",ne:"नेपाल ऐतिहासिक विरासत",icon:"book",description:"Nepal history, documented public roles and contributions by era",group:"EXPLORE"},
+{slug:"vidhan",label:"Vidhan · Rites",ne:"विधान · संस्कार",icon:"book",description:"Cultural rites, educational traditions and respectful remembrance",group:"EXPLORE"},
 {slug:"religions",label:"Traditions",ne:"धार्मिक परम्परा",icon:"book",description:"Reviewed observances across traditions",group:"EXPLORE"},
 {slug:"learn",label:"Learning hub",ne:"अध्ययन",icon:"notebook",description:"Published articles and sources",group:"EXPLORE"},
 {slug:"wens",label:"WENS · WBGR-109",ne:"WENS · WBGR-109",icon:"orbit",description:"Navagraha and the symbolic equilibrium system",group:"WENS"},
