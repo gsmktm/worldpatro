@@ -1,0 +1,8 @@
+# Nepal Legacy Atlas — 2026-12-05
+Coverage: ancient traditions through BS 2082; BS 2007–2082 is an inclusive 76-year label range.
+Independent historical index; not linked to Antyeshti, mortality prediction or personal birth charts.
+Initial 69 distinct records, 19 sector categories, 9 era filters. Government office index includes 39 names, including office-holders whose public service falls in BS 2082. Public roles are not political scores. Period tags are broad, not exact term timelines; overlapping boundary years are deliberate. The government list contains inconsistent term details, so no exact term dates are presented.
+Sources: OPMCM former PM register; Nepal Tourism Board historical overview; CEHRD history teaching module (text available, screenshot retrieval failed); University of California Press Himalayan Voices; Golchha Group corporate history (first-party account); New Business Age; International Studies Global Quarterly; Archive Nepal; Nepal Olympic Committee.
+No private data, inferred birth times, living-person death records, or unsupported rankings. Janak and Sita are explicitly traditional records.
+Next: claim-level citations and reviewed biographies, additional historical rulers and regional history, judicial and scientific archives, media, diplomacy, art, industry, sports and social history. Empty categories explicitly remain empty, not fabricated.
+Routes: /app/legacy, GET /api/v1/history/legacy?q=&category=&era=&page=1. Run node --experimental-strip-types scripts/validate-nepal-legacy.mjs, typecheck and build. No production DB migration or deployment in this change.
