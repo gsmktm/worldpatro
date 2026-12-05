@@ -1,0 +1,11 @@
+import assert from "node:assert/strict";
+import {VIDHAN_ARTICLES,searchVidhan,isVidhanEditorial} from "../src/lib/vidhan/catalog.ts";
+assert.equal(VIDHAN_ARTICLES.length,6);
+assert.equal(new Set(VIDHAN_ARTICLES.map(r=>r.slug)).size,6);
+assert(VIDHAN_ARTICLES.every(r=>r.sourceUrl.startsWith("https://")&&r.sourceName&&r.body));
+assert(searchVidhan("श्राद्ध").length>0);
+assert.equal(searchVidhan("unmatchable-xyz").length,0);
+const record={kind:"article",slug:"vidhan-ritual-test",tradition:"Vidhan",status:"published",sourceUrl:"https://example.org"};
+assert(isVidhanEditorial(record));
+for(const patch of [{status:"draft"},{status:"in_review"},{slug:"unrelated"},{sourceUrl:"http://example.org"},{tradition:"Other"},{kind:"source"}])assert(!isVidhanEditorial({...record,...patch}));
+console.log("Vidhan catalog and editorial gating checks passed.");
