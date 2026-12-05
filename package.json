@@ -13,7 +13,9 @@
     "test:vedic": "node --experimental-strip-types scripts/validate-vedic-day.mjs",
     "test:icons": "node --experimental-strip-types scripts/validate-icon-atlas.mjs",
     "test:vidhan": "node --experimental-strip-types scripts/validate-vidhan.mjs",
-    "test:legacy": "node --experimental-strip-types scripts/validate-nepal-legacy.mjs"
+    "test:legacy": "node --experimental-strip-types scripts/validate-nepal-legacy.mjs",
+    "test:legacy:profiles": "node --experimental-strip-types scripts/validate-legacy-profiles.mjs",
+    "legacy:queue": "node --experimental-strip-types scripts/legacy-research-queue.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "0.12.7",
