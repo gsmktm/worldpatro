@@ -11,7 +11,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test:vedic": "node --experimental-strip-types scripts/validate-vedic-day.mjs",
-    "test:icons": "node --experimental-strip-types scripts/validate-icon-atlas.mjs"
+    "test:icons": "node --experimental-strip-types scripts/validate-icon-atlas.mjs",
+    "test:vidhan": "node --experimental-strip-types scripts/validate-vidhan.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "0.12.7",
