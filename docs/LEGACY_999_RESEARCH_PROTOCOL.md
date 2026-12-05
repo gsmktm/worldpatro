@@ -12,4 +12,4 @@ Seven domain agents in legacy-agents.ts; two domain subagents each; five shared 
 - A source-linked draft is not a reviewed or complete biography. Unknowns remain null. Do not turn absent controversy records into an assertion of innocence or wrongdoing.
 
 ## Current delivery
-69 separate detail routes; 5 enriched draft profiles; 3 public birth-date records of differing evidence quality. 930 further distinct names needed. No verified calculated charts. Read-only detail API and progress counter. Research queue for 69 existing entries; not a running multi-agent research service. No live DB change. CI and full editorial review required before release.
+79 separate detail routes; 5 enriched draft profiles; 3 public birth-date records of differing evidence quality. 920 further distinct names needed. No verified calculated charts. Read-only detail API and progress counter. Research queue for 79 existing entries; not a running multi-agent research service. No live DB change. CI and full editorial review required before release.
