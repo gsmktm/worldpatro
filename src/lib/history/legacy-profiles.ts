@@ -108,7 +108,7 @@ const ENRICHMENTS:Record<string,Enrichment>={
   "bp-koirala": {
     "birth": {
       "ad": "1914-09-08",
-      "bs": "1971-06-24",
+      "bs": "1971-05-24",
       "precision": "day",
       "source": {
         "url": "https://radionepalonline.com/en/2023/07/22/359471.html",
