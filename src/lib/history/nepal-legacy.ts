@@ -876,6 +876,133 @@ export const LEGACY_RECORDS:readonly LegacyRecord[]=[
     "source": "https://www.nocnepal.org.np/olympians-from-nepal-in-1984-ad",
     "sourceName": "Nepal Olympic Committee",
     "kind": "public-career"
+  },
+  {
+    "id": "yalumber",
+    "name": "यलम्बर",
+    "category": "tradition",
+    "eras": [
+      "ancient"
+    ],
+    "role": "किरात शासनसम्बन्धी ऐतिहासिक तथा महाभारत परम्परा",
+    "kind": "traditional",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "sourceName": "नेपाल पर्यटन बोर्ड"
+  },
+  {
+    "id": "bhrikuti",
+    "name": "भृकुटी",
+    "category": "diplomacy",
+    "eras": [
+      "ancient"
+    ],
+    "role": "नेपाल–तिब्बत ऐतिहासिक सम्बन्धको परम्परा",
+    "kind": "traditional",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "sourceName": "नेपाल पर्यटन बोर्ड"
+  },
+  {
+    "id": "yaksha-malla",
+    "name": "यक्ष मल्ल",
+    "category": "royal",
+    "eras": [
+      "medieval"
+    ],
+    "role": "मल्लकालीन शासन र उपत्यकाको राज्य विभाजन",
+    "kind": "historical",
+    "source": "https://trade.ntb.gov.np/know-nepal/nepals-history/",
+    "sourceName": "नेपाल पर्यटन बोर्ड"
+  },
+  {
+    "id": "ganesh-man-singh",
+    "name": "गणेशमान सिंह",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
+  },
+  {
+    "id": "surya-prasad-upadhyaya",
+    "name": "सूर्यप्रसाद उपाध्याय",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
+  },
+  {
+    "id": "ram-narayan-mishra",
+    "name": "रामनारायण मिश्र",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
+  },
+  {
+    "id": "diwan-singh-rai",
+    "name": "दीवान सिंह राई",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
+  },
+  {
+    "id": "yogendra-man-sherchan",
+    "name": "योगेन्द्रमान शेरचन",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
+  },
+  {
+    "id": "jaman-singh-gurung",
+    "name": "जमन सिंह गुरुङ",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
+  },
+  {
+    "id": "prem-raj-angdambe",
+    "name": "प्रेमराज आङ्दम्बे",
+    "category": "governance",
+    "eras": [
+      "transition",
+      "panchayat"
+    ],
+    "role": "२०१७ सालपछि सुन्दरीजलमा बन्दी बनाइएका सार्वजनिक राजनीतिक व्यक्तित्व; संग्रहालय अभिलेख",
+    "source": "https://info.gokarneshwormun.gov.np/tourist-places/20",
+    "sourceName": "गोकर्णेश्वर नगरपालिका — बीपी सङ्ग्रहालय",
+    "kind": "historical"
   }
 ];
 export function filterLegacy(q:string,category:string,era:string){const needle=q.trim().toLowerCase();return LEGACY_RECORDS.filter(r=>(!category||r.category===category)&&(!era||r.eras.some(e=>e===era))&&[r.name,r.id,r.role].some(v=>v.toLowerCase().includes(needle)));}
